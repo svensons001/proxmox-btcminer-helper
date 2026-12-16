@@ -1,5 +1,7 @@
 # Proxmox BTC Miner LXC Helper
 
+> **Experimental software:** This Proxmox helper is experimental and not production-ready. It is intended for testing and development only.
+
 A self-hosted Proxmox VE helper that creates a clean, unprivileged Ubuntu 24.04 LXC for the native BTC Miner SV2 Linux package. It does not clone the existing mining LXC, install Docker, migrate Docker containers, or copy runtime data.
 
 This is an independently maintained helper script, not an official Proxmox VE or community-scripts project.
