@@ -4,8 +4,6 @@ A self-hosted Proxmox VE helper that creates a clean, unprivileged Ubuntu 24.04 
 
 This is an independently maintained helper script, not an official Proxmox VE or community-scripts project.
 
-For an amd64 Docker-based alternative, see the [BTC Miner x86_64 Container](https://github.com/svensons001/BTCMiner-x86_64-Container). This helper remains a native-LXC workflow and does not install Docker.
-
 ## What it creates
 
 - Ubuntu 24.04 amd64 standard LXC template
