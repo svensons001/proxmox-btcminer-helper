@@ -57,4 +57,4 @@ Then browse to http://127.0.0.1:8765 on that same machine. Do not expose dashboa
 
 ## Scope and license
 
-The MIT license in this repository applies only to the original helper script and documentation authored for this project. The BTC Miner package, Proxmox VE, Ubuntu, and all other third-party components remain governed by their own licenses. The helper script does not imply official Proxmox support or that CPU mining is economically useful.
+The PolyForm Noncommercial License 1.0.0 in this repository applies only to the original helper script and documentation authored for this project. The BTC Miner package, Proxmox VE, Ubuntu, and all other third-party components remain governed by their own licenses. The helper script does not imply official Proxmox support or that CPU mining is economically useful.
